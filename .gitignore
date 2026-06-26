@@ -1,0 +1,8 @@
+# Fly
+.fly/
+fly.*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
